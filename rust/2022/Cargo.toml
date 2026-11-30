@@ -11,7 +11,7 @@ itertools.workspace = true
 nom = { workspace = true, features = ["alloc"] }
 num.workspace = true
 smallvec = "1"
-take-until = "0.2"
+take-until = "0.3"
 
 [[bin]]
 name = "advent-2022-day01"

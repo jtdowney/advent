@@ -7,7 +7,7 @@ edition.workspace = true
 advent-common.workspace = true
 anyhow.workspace = true
 itertools.workspace = true
-nalgebra = "0.34"
+nalgebra = "0.35"
 nom = { workspace = true, features = ["alloc"] }
 regex.workspace = true
 

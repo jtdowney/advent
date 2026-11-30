@@ -7,8 +7,8 @@ edition.workspace = true
 advent-common.workspace = true
 anyhow.workspace = true
 itertools.workspace = true
-winnow = "0.7"
-z3 = "0.19"
+winnow = "1"
+z3 = "0.25"
 
 [[bin]]
 name = "advent-2025-day01"
