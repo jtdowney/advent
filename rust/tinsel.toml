@@ -1,0 +1,2 @@
+build = "cargo build --release -p advent-{year} --bin advent-{year}-day{day:02}"
+run = "./target/release/advent-{year}-day{day:02} {input}"

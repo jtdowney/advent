@@ -1,0 +1,30 @@
+[workspace]
+resolver = "3"
+members = [
+    "common",
+    "2015",
+    "2016",
+    "2017",
+    "2018",
+    "2019",
+    "2020",
+    "2021",
+    "2022",
+    "2023",
+    "2024",
+    "2025",
+]
+
+[workspace.package]
+version = "0.1.0"
+edition = "2024"
+
+[workspace.dependencies]
+advent-common = { path = "common" }
+advent-of-code-ocr = "0.1"
+anyhow = "1"
+itertools = "0.14"
+md5 = "0.8"
+nom = "8"
+num = "0.4"
+regex = "1"

@@ -1,0 +1,2 @@
+build = "cd {year} && gleam build --no-print-progress"
+run = "cd {year} && gleam run --no-print-progress -m day{day} -- ../{input}"

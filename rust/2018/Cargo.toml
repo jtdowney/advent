@@ -1,0 +1,111 @@
+[package]
+name = "advent-2018"
+version.workspace = true
+edition.workspace = true
+
+[dependencies]
+advent-common.workspace = true
+anyhow.workspace = true
+itertools.workspace = true
+nom.workspace = true
+regex.workspace = true
+
+[[bin]]
+name = "advent-2018-day01"
+path = "src/day1.rs"
+
+[[bin]]
+name = "advent-2018-day02"
+path = "src/day2.rs"
+
+[[bin]]
+name = "advent-2018-day03"
+path = "src/day3.rs"
+
+[[bin]]
+name = "advent-2018-day04"
+path = "src/day4.rs"
+
+[[bin]]
+name = "advent-2018-day05"
+path = "src/day5.rs"
+
+[[bin]]
+name = "advent-2018-day06"
+path = "src/day6.rs"
+
+[[bin]]
+name = "advent-2018-day07"
+path = "src/day7.rs"
+
+[[bin]]
+name = "advent-2018-day08"
+path = "src/day8.rs"
+
+[[bin]]
+name = "advent-2018-day09"
+path = "src/day9.rs"
+
+[[bin]]
+name = "advent-2018-day10"
+path = "src/day10.rs"
+
+[[bin]]
+name = "advent-2018-day11"
+path = "src/day11.rs"
+
+[[bin]]
+name = "advent-2018-day12"
+path = "src/day12.rs"
+
+[[bin]]
+name = "advent-2018-day13"
+path = "src/day13.rs"
+
+[[bin]]
+name = "advent-2018-day14"
+path = "src/day14.rs"
+
+[[bin]]
+name = "advent-2018-day15"
+path = "src/day15.rs"
+
+[[bin]]
+name = "advent-2018-day16"
+path = "src/day16.rs"
+
+[[bin]]
+name = "advent-2018-day17"
+path = "src/day17.rs"
+
+[[bin]]
+name = "advent-2018-day18"
+path = "src/day18.rs"
+
+[[bin]]
+name = "advent-2018-day19"
+path = "src/day19.rs"
+
+[[bin]]
+name = "advent-2018-day20"
+path = "src/day20.rs"
+
+[[bin]]
+name = "advent-2018-day21"
+path = "src/day21.rs"
+
+[[bin]]
+name = "advent-2018-day22"
+path = "src/day22.rs"
+
+[[bin]]
+name = "advent-2018-day23"
+path = "src/day23.rs"
+
+[[bin]]
+name = "advent-2018-day24"
+path = "src/day24.rs"
+
+[[bin]]
+name = "advent-2018-day25"
+path = "src/day25.rs"

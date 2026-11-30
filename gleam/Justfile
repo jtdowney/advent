@@ -1,0 +1,14 @@
+fmt:
+	for f in */gleam.toml; do (cd "$(dirname "$f")" && gleam format); done
+
+check:
+	for f in */gleam.toml; do (cd "$(dirname "$f")" && gleam check); done
+
+build:
+	for f in */gleam.toml; do (cd "$(dirname "$f")" && gleam build); done
+
+test:
+	for f in */gleam.toml; do (cd "$(dirname "$f")" && gleam test); done
+
+update-deps:
+	for f in */gleam.toml; do (cd "$(dirname "$f")" && gleam update); done

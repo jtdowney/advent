@@ -1,0 +1,59 @@
+[package]
+name = "advent-2025"
+version.workspace = true
+edition.workspace = true
+
+[dependencies]
+advent-common.workspace = true
+anyhow.workspace = true
+itertools.workspace = true
+winnow = "0.7"
+z3 = "0.19"
+
+[[bin]]
+name = "advent-2025-day01"
+path = "src/day1.rs"
+
+[[bin]]
+name = "advent-2025-day02"
+path = "src/day2.rs"
+
+[[bin]]
+name = "advent-2025-day03"
+path = "src/day3.rs"
+
+[[bin]]
+name = "advent-2025-day04"
+path = "src/day4.rs"
+
+[[bin]]
+name = "advent-2025-day05"
+path = "src/day5.rs"
+
+[[bin]]
+name = "advent-2025-day06"
+path = "src/day6.rs"
+
+[[bin]]
+name = "advent-2025-day07"
+path = "src/day7.rs"
+
+[[bin]]
+name = "advent-2025-day08"
+path = "src/day8.rs"
+
+[[bin]]
+name = "advent-2025-day09"
+path = "src/day9.rs"
+
+[[bin]]
+name = "advent-2025-day10"
+path = "src/day10.rs"
+
+[[bin]]
+name = "advent-2025-day11"
+path = "src/day11.rs"
+
+[[bin]]
+name = "advent-2025-day12"
+path = "src/day12.rs"

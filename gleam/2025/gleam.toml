@@ -1,0 +1,9 @@
+name = "advent_2025"
+version = "1.0.0"
+
+[dependencies]
+advent_common = { path = "../common" }
+gleam_community_maths = ">= 2.0.2 and < 3.0.0"
+gleam_stdlib = ">= 1.0.0 and < 2.0.0"
+iv = ">= 1.4.4 and < 2.0.0"
+snag = ">= 1.2.0 and < 2.0.0"

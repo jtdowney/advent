@@ -1,0 +1,114 @@
+[package]
+name = "advent-2022"
+version.workspace = true
+edition.workspace = true
+
+[dependencies]
+advent-common.workspace = true
+advent-of-code-ocr.workspace = true
+anyhow.workspace = true
+itertools.workspace = true
+nom = { workspace = true, features = ["alloc"] }
+num.workspace = true
+smallvec = "1"
+take-until = "0.2"
+
+[[bin]]
+name = "advent-2022-day01"
+path = "src/day1.rs"
+
+[[bin]]
+name = "advent-2022-day02"
+path = "src/day2.rs"
+
+[[bin]]
+name = "advent-2022-day03"
+path = "src/day3.rs"
+
+[[bin]]
+name = "advent-2022-day04"
+path = "src/day4.rs"
+
+[[bin]]
+name = "advent-2022-day05"
+path = "src/day5.rs"
+
+[[bin]]
+name = "advent-2022-day06"
+path = "src/day6.rs"
+
+[[bin]]
+name = "advent-2022-day07"
+path = "src/day7.rs"
+
+[[bin]]
+name = "advent-2022-day08"
+path = "src/day8.rs"
+
+[[bin]]
+name = "advent-2022-day09"
+path = "src/day9.rs"
+
+[[bin]]
+name = "advent-2022-day10"
+path = "src/day10.rs"
+
+[[bin]]
+name = "advent-2022-day11"
+path = "src/day11.rs"
+
+[[bin]]
+name = "advent-2022-day12"
+path = "src/day12.rs"
+
+[[bin]]
+name = "advent-2022-day13"
+path = "src/day13.rs"
+
+[[bin]]
+name = "advent-2022-day14"
+path = "src/day14.rs"
+
+[[bin]]
+name = "advent-2022-day15"
+path = "src/day15.rs"
+
+[[bin]]
+name = "advent-2022-day16"
+path = "src/day16.rs"
+
+[[bin]]
+name = "advent-2022-day17"
+path = "src/day17.rs"
+
+[[bin]]
+name = "advent-2022-day18"
+path = "src/day18.rs"
+
+[[bin]]
+name = "advent-2022-day19"
+path = "src/day19.rs"
+
+[[bin]]
+name = "advent-2022-day20"
+path = "src/day20.rs"
+
+[[bin]]
+name = "advent-2022-day21"
+path = "src/day21.rs"
+
+[[bin]]
+name = "advent-2022-day22"
+path = "src/day22.rs"
+
+[[bin]]
+name = "advent-2022-day23"
+path = "src/day23.rs"
+
+[[bin]]
+name = "advent-2022-day24"
+path = "src/day24.rs"
+
+[[bin]]
+name = "advent-2022-day25"
+path = "src/day25.rs"
