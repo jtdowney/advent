@@ -1,0 +1,13 @@
+[package]
+name = "advent-2026"
+version.workspace = true
+edition.workspace = true
+
+[dependencies]
+advent-common.workspace = true
+anyhow.workspace = true
+itertools.workspace = true
+
+[[bin]]
+name = "advent-2026-day01"
+path = "src/day1.rs"

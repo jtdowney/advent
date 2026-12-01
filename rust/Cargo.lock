@@ -132,6 +132,15 @@ dependencies = [
 ]
 
 [[package]]
+name = "advent-2026"
+version = "0.1.0"
+dependencies = [
+ "advent-common",
+ "anyhow",
+ "itertools 0.15.0",
+]
+
+[[package]]
 name = "advent-common"
 version = "0.1.0"
 dependencies = [
