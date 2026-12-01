@@ -1,0 +1,7 @@
+name = "advent_2026"
+version = "1.0.0"
+
+[dependencies]
+advent_common = { path = "../common" }
+gleam_stdlib = ">= 1.0.0 and < 2.0.0"
+snag = ">= 1.2.0 and < 2.0.0"
