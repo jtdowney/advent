@@ -11,3 +11,7 @@ itertools.workspace = true
 [[bin]]
 name = "advent-2026-day01"
 path = "src/day1.rs"
+
+[[bin]]
+name = "advent-2026-day02"
+path = "src/day2.rs"
