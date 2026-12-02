@@ -60,9 +60,9 @@ impl Scanner {
 impl FromIterator<Point> for Scanner {
     fn from_iter<T: IntoIterator<Item = Point>>(iter: T) -> Self {
         let points = iter.into_iter().collect::<Vec<Point>>();
-        let distances = points.iter().enumerate().tuple_combinations().fold(
+        let distances = points.iter().enumerate().array_combinations().fold(
             HashMap::<(usize, u32), HashSet<usize>>::new(),
-            |mut acc, ((left_index, left), (right_index, right))| {
+            |mut acc, [(left_index, left), (right_index, right)]| {
                 let distance = (left - right).norm_squared() as u32;
                 acc.entry((left_index, distance))
                     .or_default()
@@ -195,8 +195,8 @@ fn part2(input: &Input) -> Option<i32> {
                 origin.coords.iter().map(|x| x.round() as i32),
             ))
         })
-        .tuple_combinations()
-        .map(|(left, right)| (left - right).abs().sum())
+        .array_combinations()
+        .map(|[left, right]| (left - right).abs().sum())
         .max()
 }
 

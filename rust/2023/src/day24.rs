@@ -66,8 +66,8 @@ fn part1(hailstones: &[Hailstone]) -> usize {
     const MAX: f64 = 400_000_000_000_000.0;
 
     (0..hailstones.len())
-        .tuple_combinations()
-        .filter_map(|(i, j)| find_2d_intersection(&hailstones[i], &hailstones[j]))
+        .array_combinations()
+        .filter_map(|[i, j]| find_2d_intersection(&hailstones[i], &hailstones[j]))
         .filter(|&(x, y, t1, t2)| {
             t1 >= 0.0 && t2 >= 0.0 && (MIN..=MAX).contains(&x) && (MIN..=MAX).contains(&y)
         })
@@ -195,8 +195,8 @@ mod tests {
     fn test_part1() {
         let hailstones = generator(EXAMPLE).unwrap();
         let result = (0..hailstones.len())
-            .tuple_combinations()
-            .filter_map(|(i, j)| find_2d_intersection(&hailstones[i], &hailstones[j]))
+            .array_combinations()
+            .filter_map(|[i, j]| find_2d_intersection(&hailstones[i], &hailstones[j]))
             .filter(|&(x, y, t1, t2)| {
                 t1 >= 0.0 && t2 >= 0.0 && (7.0..=27.0).contains(&x) && (7.0..=27.0).contains(&y)
             })

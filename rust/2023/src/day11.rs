@@ -40,9 +40,9 @@ fn solve(map: &Map) -> Option<(i64, i64)> {
         })
         .collect_vec();
 
-    let (p1, p2) = galaxies.iter().tuple_combinations().fold(
+    let (p1, p2) = galaxies.iter().array_combinations().fold(
         (0, 0),
-        |(p1, p2), ((ax, ay, adx, ady), (bx, by, bdx, bdy))| {
+        |(p1, p2), [(ax, ay, adx, ady), (bx, by, bdx, bdy)]| {
             let base = (ax - bx).abs() + (ay - by).abs();
             let empty = (adx - bdx).abs() + (ady - bdy).abs();
             (p1 + base + empty, p2 + base + empty * 999_999)

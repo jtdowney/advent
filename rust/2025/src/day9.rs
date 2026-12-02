@@ -125,8 +125,8 @@ fn part1(input: &[Point]) -> Option<u64> {
     input
         .iter()
         .copied()
-        .tuple_combinations()
-        .map(|(a, b)| a.area(b))
+        .array_combinations()
+        .map(|[a, b]| a.area(b))
         .max()
 }
 
@@ -136,9 +136,9 @@ fn part2(input: &[Point]) -> Option<u64> {
     input
         .iter()
         .copied()
-        .tuple_combinations()
-        .filter(|&(a, b)| polygon.contains_rectangle(a, b))
-        .map(|(a, b)| a.area(b))
+        .array_combinations()
+        .filter(|&[a, b]| polygon.contains_rectangle(a, b))
+        .map(|[a, b]| a.area(b))
         .max()
 }
 

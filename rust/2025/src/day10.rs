@@ -62,7 +62,7 @@ impl Machine {
             .collect::<Vec<_>>();
 
         for var in &button_vars {
-            opt.assert(&var.ge(Int::from_u64(0)));
+            opt.assert(var.ge(Int::from_u64(0)));
         }
 
         for (counter_idx, &target) in self.joltage.iter().enumerate() {
@@ -75,7 +75,7 @@ impl Machine {
                 .sum::<Int>();
 
             let target_val = Int::from_u64(target);
-            opt.assert(&sum.eq(&target_val));
+            opt.assert(sum.eq(&target_val));
         }
 
         let total = button_vars.iter().cloned().sum::<Int>();

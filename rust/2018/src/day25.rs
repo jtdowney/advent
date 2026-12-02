@@ -47,7 +47,7 @@ fn union(parent: &mut [usize], x: usize, y: usize) {
 fn part1(points: &[Point]) -> usize {
     let n = points.len();
     let mut parent = (0..n).collect::<Vec<_>>();
-    for (i, j) in (0..n).tuple_combinations() {
+    for [i, j] in (0..n).array_combinations() {
         if manhattan_distance(&points[i], &points[j]) <= 3 {
             union(&mut parent, i, j);
         }

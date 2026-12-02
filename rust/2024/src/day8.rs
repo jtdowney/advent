@@ -35,8 +35,8 @@ fn part1((antennas, bounds): &(HashMap<char, Vec<Point>>, Point)) -> usize {
         .flat_map(|points| {
             points
                 .iter()
-                .tuple_combinations()
-                .flat_map(|((x1, y1), (x2, y2))| {
+                .array_combinations()
+                .flat_map(|[(x1, y1), (x2, y2)]| {
                     let dx = x2 - x1;
                     let dy = y2 - y1;
                     [(x1 - dx, y1 - dy), (x2 + dx, y2 + dy)]
@@ -53,8 +53,8 @@ fn part2((antennas, bounds): &(HashMap<char, Vec<Point>>, Point)) -> usize {
         .flat_map(|points| {
             points
                 .iter()
-                .tuple_combinations()
-                .flat_map(|(p1 @ (x1, y1), p2 @ (x2, y2))| {
+                .array_combinations()
+                .flat_map(|[p1 @ (x1, y1), p2 @ (x2, y2)]| {
                     let dx = x2 - x1;
                     let dy = y2 - y1;
                     iter::successors(Some(*p1), move |&(x, y)| Some((x - dx, y - dy)))

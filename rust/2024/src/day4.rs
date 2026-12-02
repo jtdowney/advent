@@ -91,8 +91,8 @@ fn part2(grid: &Grid) -> usize {
         .flat_map(|starts| {
             starts
                 .iter()
-                .tuple_combinations()
-                .filter(|&(&a, &b)| is_crossing(a, b))
+                .array_combinations()
+                .filter(|&[&a, &b]| is_crossing(a, b))
         })
         .count()
 }

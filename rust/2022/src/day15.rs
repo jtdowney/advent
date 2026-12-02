@@ -107,15 +107,15 @@ fn part2(input: &HashMap<Point, Point>) -> Option<i64> {
         .collect::<Vec<_>>();
     let searchx = corners
         .iter()
-        .tuple_combinations()
-        .filter(|((ax, _), (bx, _))| (ax - bx).abs() == 2)
-        .map(|((ax, _), (bx, _))| ax.max(bx) - 1)
+        .array_combinations()
+        .filter(|[(ax, _), (bx, _)]| (ax - bx).abs() == 2)
+        .map(|[(ax, _), (bx, _)]| ax.max(bx) - 1)
         .collect::<HashSet<_>>();
     let searchy = corners
         .iter()
-        .tuple_combinations()
-        .filter(|((_, ay), (_, by))| (ay - by).abs() == 2)
-        .map(|((_, ay), (_, by))| ay.max(by) - 1)
+        .array_combinations()
+        .filter(|[(_, ay), (_, by)]| (ay - by).abs() == 2)
+        .map(|[(_, ay), (_, by)]| ay.max(by) - 1)
         .collect::<HashSet<_>>();
     iproduct!(searchx.iter(), searchy.iter())
         .map(|(&rx, &ry)| Point::from(RotatedPoint(rx, ry)))

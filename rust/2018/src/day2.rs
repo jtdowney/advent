@@ -25,8 +25,8 @@ fn part1(input: &[String]) -> usize {
 fn part2(input: &[String]) -> Option<String> {
     input
         .iter()
-        .tuple_combinations()
-        .find(|(item1, item2)| {
+        .array_combinations()
+        .find(|[item1, item2]| {
             let edits = item1
                 .chars()
                 .zip(item2.chars())
@@ -34,7 +34,7 @@ fn part2(input: &[String]) -> Option<String> {
                 .count();
             edits == 1
         })
-        .map(|(item1, item2)| {
+        .map(|[item1, item2]| {
             item1
                 .chars()
                 .zip(item2.chars())

@@ -27,8 +27,8 @@ fn count_t_triangles(graph: &HashMap<&str, HashSet<&str>>) -> usize {
     graph
         .keys()
         .copied()
-        .tuple_combinations()
-        .filter(|(a, b, c)| {
+        .array_combinations()
+        .filter(|[a, b, c]| {
             graph.get(a).is_some_and(|n| n.contains(b) && n.contains(c))
                 && graph.get(b).is_some_and(|n| n.contains(c))
                 && [a, b, c].iter().any(|name| name.starts_with('t'))
