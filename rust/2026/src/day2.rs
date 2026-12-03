@@ -41,13 +41,14 @@ fn generator(input: &str) -> anyhow::Result<Vec<Waypoint>> {
 }
 
 fn part1(input: &[Waypoint]) -> usize {
-    let (_, distance) = input
+    input
         .iter()
-        .fold((Waypoint::Red, 0), |(pos, dist), &target| {
-            (target, dist + pos.distance_to(target))
-        });
-
-    distance
+        .scan(Waypoint::Red, |pos, &target| {
+            let dist = pos.distance_to(target);
+            *pos = target;
+            Some(dist)
+        })
+        .sum()
 }
 
 fn part2(input: &[Waypoint]) -> usize {
