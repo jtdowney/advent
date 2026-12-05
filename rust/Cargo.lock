@@ -138,6 +138,7 @@ dependencies = [
  "advent-common",
  "anyhow",
  "itertools 0.15.0",
+ "winnow",
 ]
 
 [[package]]
