@@ -139,6 +139,7 @@ dependencies = [
  "anyhow",
  "itertools 0.15.0",
  "winnow",
+ "z3",
 ]
 
 [[package]]

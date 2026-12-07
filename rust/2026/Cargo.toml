@@ -8,6 +8,7 @@ advent-common.workspace = true
 anyhow.workspace = true
 itertools.workspace = true
 winnow.workspace = true
+z3.workspace = true
 
 [[bin]]
 name = "advent-2026-day01"
@@ -32,3 +33,7 @@ path = "src/day5.rs"
 [[bin]]
 name = "advent-2026-day06"
 path = "src/day6.rs"
+
+[[bin]]
+name = "advent-2026-day07"
+path = "src/day7.rs"
