@@ -3,10 +3,9 @@ use std::{
     num::ParseIntError,
 };
 
+use advent_2018::vm::{ALL_OPCODES, Instruction, Opcode};
 use anyhow::Context;
 use regex::Regex;
-
-use advent_2018::vm::{ALL_OPCODES, Instruction, Opcode};
 
 type Registers = Vec<usize>;
 

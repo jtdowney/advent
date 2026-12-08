@@ -1,8 +1,7 @@
 use std::convert::TryFrom;
 
-use anyhow::Result;
-
 use advent_2019::intcode::{ComputerState, StepResult, parse_program, run_network_computer, step};
+use anyhow::Result;
 
 #[derive(Debug)]
 struct Network {

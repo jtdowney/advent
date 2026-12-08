@@ -1,8 +1,7 @@
 use std::collections::{HashMap, HashSet, VecDeque};
 
-use anyhow::Result;
-
 use advent_2019::intcode::{ComputerState, ascii_to_codes, parse_program, run_to_completion};
+use anyhow::Result;
 
 type Path = Vec<String>;
 type ItemLocations = HashMap<String, Path>;

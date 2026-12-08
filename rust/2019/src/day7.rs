@@ -1,8 +1,7 @@
 use std::iter;
 
-use itertools::Itertools;
-
 use advent_2019::intcode::{ComputerState, parse_program, run_until_output};
+use itertools::Itertools;
 
 fn generate(input: &str) -> anyhow::Result<Vec<i64>> {
     parse_program(input)

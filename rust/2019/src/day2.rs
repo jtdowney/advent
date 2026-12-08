@@ -1,6 +1,5 @@
-use itertools::iproduct;
-
 use advent_2019::intcode::{ComputerState, parse_program, run_to_completion};
+use itertools::iproduct;
 
 const SEARCH: i64 = 19690720;
 
