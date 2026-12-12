@@ -49,3 +49,7 @@ path = "src/day9.rs"
 [[bin]]
 name = "advent-2026-day10"
 path = "src/day10.rs"
+
+[[bin]]
+name = "advent-2026-day11"
+path = "src/day11.rs"
